@@ -23,10 +23,25 @@ section{padding:48px 0}.section-title{font-size:30px;margin:0 0 8px}.section-sub
 ul{padding-left:20px;color:var(--muted)}li{margin:6px 0}.contact{display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact a{overflow-wrap:anywhere}
 footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px;text-align:center}
 @media(max-width:760px){.hero{grid-template-columns:1fr;padding:58px 0}.grid,.grid.three,.contact{grid-template-columns:1fr}.links{display:none}section{padding:34px 0}}
+
+/* Certifications */
+.cert-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cert-card{position:relative;overflow:hidden;background:linear-gradient(145deg,#14263d,#0d192a);border:1px solid var(--line);border-radius:18px;padding:24px;transition:transform .2s ease,border-color .2s ease}
+.cert-card:hover{transform:translateY(-4px);border-color:#b58b53}
+.cert-head{display:flex;align-items:flex-start;gap:14px}
+.cert-icon{flex:0 0 46px;width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:#e9bd7218;border:1px solid #e9bd7255;color:var(--gold);font-size:21px;font-weight:800}
+.cert-card h3{margin:0 0 5px;color:var(--gold);font-size:18px}
+.cert-org{color:var(--cyan);font-size:13px;font-weight:650}
+.cert-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.cert-meta span{font-size:11px;padding:5px 9px;border-radius:99px;background:#1b3550;border:1px solid #34516d;color:#dcecff}
+.cert-card p{color:var(--muted);font-size:14px;margin:14px 0 0}
+.cert-status{display:inline-flex;margin-top:14px;color:#9fe2bd;font-size:12px;font-weight:700}
+.cert-note{margin-top:18px;padding:15px 18px;border:1px solid var(--line);border-radius:12px;color:var(--muted);background:#0c1a2a;font-size:13px}
+@media(max-width:760px){.cert-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<nav><div class="wrap nav"><div class="brand">P<span>V</span> · QA PORTFOLIO</div><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="wrap nav"><div class="brand">P<span>V</span> · QA PORTFOLIO</div><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#education">Education</a><a href="#contact">Contact</a></div></div></nav>
 <main class="wrap">
 <header class="hero">
 <div>
@@ -82,7 +97,19 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
 </div>
 </section>
 
-<section id="education">
+
+<section id="certifications">
+<div class="eyebrow">Credentials & learning</div><h2 class="section-title">Certifications & Professional Training</h2>
+<p class="section-sub">A record of technical training and course completion, listed with the details shown on the certificates.</p>
+<div class="cert-grid">
+<article class="cert-card"><div class="cert-head"><div class="cert-icon">QA</div><div><h3>Full Stack Testing</h3><div class="cert-org">QEdge Technologies · Hyderabad</div></div></div><p>Completed training in Full Stack Testing (Manual, Selenium & Playwright).</p><div class="cert-meta"><span>July–November 2026</span><span>Certificate ID: QET09266</span></div><div class="cert-status">✓ Course completed</div></article>
+<article class="cert-card"><div class="cert-head"><div class="cert-icon">J</div><div><h3>Core & Advanced Java</h3><div class="cert-org">Samyak IT Solutions Pvt. Ltd.</div></div></div><p>Practical training in Core and Advanced Java with project work.</p><div class="cert-meta"><span>20 Dec 2020 – 10 Mar 2021</span><span>Certificate of Excellence</span></div><div class="cert-status">✓ Training completed</div></article>
+<article class="cert-card"><div class="cert-head"><div class="cert-icon">J</div><div><h3>Core Java</h3><div class="cert-org">Naresh i Technologies · Hyderabad</div></div></div><p>Completed a course in Core Java.</p><div class="cert-meta"><span>May–July 2022</span><span>Course completion</span></div><div class="cert-status">✓ Course completed</div></article>
+<article class="cert-card"><div class="cert-head"><div class="cert-icon">C++</div><div><h3>C/C++ Training</h3><div class="cert-org">CodeMantra · Indore</div></div></div><p>Completed C/C++ training at the CodeMantra learning centre.</p><div class="cert-meta"><span>7 Jan – 16 Mar 2019</span><span>Training certificate</span></div><div class="cert-status">✓ Training completed</div></article>
+</div>
+<div class="cert-note">Certificate scans can be shared with recruiters on request. Internship offers and training letters are kept separate from completed course certifications.</div>
+</section>
+\n<section id="education">
 <div class="eyebrow">Academic background</div><h2 class="section-title">Education</h2>
 <div class="card"><h3>Bachelor of Technology – Computer Science</h3><p>Sri Aurobindo Institute of Technology · 2021</p><p>Foundation in computer science and software engineering concepts.</p></div>
 </section>
