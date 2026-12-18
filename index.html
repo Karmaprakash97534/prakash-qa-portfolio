@@ -39,6 +39,31 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
 .cert-status{display:inline-flex;margin-top:14px;color:#9fe2bd;font-size:12px;font-weight:700}
 .cert-note{margin-top:18px;padding:15px 18px;border:1px solid var(--line);border-radius:12px;color:var(--muted);background:#0c1a2a;font-size:13px}
 @media(max-width:760px){.cert-grid{grid-template-columns:1fr}}
+
+/* Certificate gallery refresh */
+.cert-intro{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}
+.cert-count{border:1px solid #b58b5366;background:#e9bd7212;color:var(--gold);padding:9px 14px;border-radius:12px;font-size:13px;font-weight:800;white-space:nowrap}
+.cert-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.cert-card{padding:0;overflow:hidden;background:linear-gradient(145deg,#14263d,#0b1727);border:1px solid var(--line);border-radius:18px;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.cert-card:hover{transform:translateY(-5px);border-color:#b58b53;box-shadow:0 18px 42px #0005}
+.cert-preview{position:relative;padding:18px;background:linear-gradient(135deg,#203951,#0d1b2c);border-bottom:1px solid var(--line)}
+.cert-preview img{display:block;width:100%;height:205px;object-fit:contain;background:#f7f7f7;border-radius:10px;padding:7px}
+.cert-type{position:absolute;top:28px;left:28px;background:#07111fe8;color:var(--gold);border:1px solid #e9bd7277;padding:5px 10px;border-radius:30px;font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.cert-body{padding:21px}
+.cert-body h3{margin:0 0 5px;color:var(--text);font-size:19px}
+.cert-org{color:var(--cyan);font-size:13px;font-weight:700}
+.cert-body p{color:var(--muted);font-size:13px;margin:12px 0}
+.cert-meta{display:flex;flex-wrap:wrap;gap:7px;margin:13px 0}
+.cert-meta span{font-size:11px;padding:5px 9px;border-radius:7px;background:#1b3550;border:1px solid #34516d;color:#dcecff}
+.cert-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px}
+.cert-view{display:inline-flex;align-items:center;gap:7px;padding:9px 13px;background:linear-gradient(120deg,#f0cf8e,#c58c42);color:#101827;border-radius:8px;font-size:12px;font-weight:800}
+.cert-view:hover{color:#101827;filter:brightness(1.08)}
+.cert-skill{font-size:11px;color:var(--cyan)}
+.cert-status{display:inline-flex;margin:0;color:#9fe2bd;font-size:11px;font-weight:800;letter-spacing:.4px;text-transform:uppercase}
+.cert-status.progress{color:#f2c879}
+.cert-note{margin-top:22px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;color:var(--muted);background:#0c1a2a;font-size:13px}
+@media(max-width:760px){.cert-grid{grid-template-columns:1fr}.cert-intro{align-items:flex-start;flex-direction:column}.cert-preview img{height:190px}}
+
 </style>
 </head>
 <body>
@@ -134,26 +159,30 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
 </section>
 
 <section id="certifications">
-<div class="eyebrow">Credentials & learning</div><h2 class="section-title">Certifications, Training & Internship</h2>
-<p class="section-sub">Technical learning and course credentials, presented separately from professional employment experience.</p>
+<div class="eyebrow">Learning milestones</div>
+<div class="cert-intro"><div><h2 class="section-title">Certificates & Training</h2><p class="section-sub" style="margin-bottom:0">A visual record of technical training, programming foundations and QA learning.</p></div><div class="cert-count">04 CERTIFICATES · 01 INTERNSHIP</div></div>
 <div class="cert-grid">
 <article class="cert-card">
-<a href="prakash_certificate_github.jpg" target="_blank" rel="noopener" aria-label="Open Full Stack Testing certificate"><img class="cert-image" src="prakash_certificate_github.jpg" alt="Full Stack Testing certificate"></a><div class="cert-head"><div class="cert-icon">QA</div><div><h3>Full Stack Testing</h3><div class="cert-org">QEdge Technologies · Hyderabad</div></div></div><p>Completed Full Stack Testing training covering Manual Testing, Selenium and Playwright.</p><div class="cert-meta"><span>July – November 2026</span><span>Certificate ID: QET09266</span></div><div class="cert-status">✓ Course completed</div>
-<a class="cert-view" href="prakash_certificate_github.jpg" target="_blank" rel="noopener">View Certificate ↗</a></article>
+<div class="cert-preview"><span class="cert-type">Quality Assurance</span><a href="prakash_certificate_github.jpg" target="_blank" rel="noopener"><img src="prakash_certificate_github.jpg" alt="QEdge Technologies Full Stack Testing certificate" loading="lazy"></a></div>
+<div class="cert-body"><h3>Full Stack Testing</h3><div class="cert-org">QEdge Technologies · Hyderabad</div><p>Training in Manual Testing, Selenium and Playwright, building a foundation for software quality assurance.</p><div class="cert-meta"><span>Jul – Nov 2026</span><span>Certificate ID: QET09266</span><span>Completed</span></div><div class="cert-actions"><a class="cert-view" href="prakash_certificate_github.jpg" target="_blank" rel="noopener">View certificate ↗</a><span class="cert-skill">Manual QA · Selenium · Playwright</span></div></div>
+</article>
 <article class="cert-card">
-<a href="certificates/samyak.jpg" target="_blank" rel="noopener" aria-label="Open Core & Advanced Java certificate"><img class="cert-image" src="certificates/samyak.jpg" alt="Core & Advanced Java certificate"></a><div class="cert-head"><div class="cert-icon">J</div><div><h3>Core & Advanced Java</h3><div class="cert-org">Samyak IT Solutions Pvt. Ltd.</div></div></div><p>Practical training in Core and Advanced Java with project work.</p><div class="cert-meta"><span>20 Dec 2020 – 10 Mar 2021</span><span>Certificate of Excellence</span></div><div class="cert-status">✓ Training completed</div>
-<a class="cert-view" href="certificates/samyak.jpg" target="_blank" rel="noopener">View Certificate ↗</a></article>
+<div class="cert-preview"><span class="cert-type">Java Programming</span><a href="certificates/samyak.jpg" target="_blank" rel="noopener"><img src="certificates/samyak.jpg" alt="Samyak IT Solutions Core and Advanced Java certificate" loading="lazy"></a></div>
+<div class="cert-body"><h3>Core & Advanced Java</h3><div class="cert-org">Samyak IT Solutions Pvt. Ltd.</div><p>Practical training in Core and Advanced Java with project work and programming fundamentals.</p><div class="cert-meta"><span>Dec 2020 – Mar 2021</span><span>Certificate of Excellence</span><span>Completed</span></div><div class="cert-actions"><a class="cert-view" href="certificates/samyak.jpg" target="_blank" rel="noopener">View certificate ↗</a><span class="cert-skill">Java · OOP · Programming</span></div></div>
+</article>
 <article class="cert-card">
-<a href="certificates/naresh.jpg" target="_blank" rel="noopener" aria-label="Open Core Java certificate"><img class="cert-image" src="certificates/naresh.jpg" alt="Core Java certificate"></a><div class="cert-head"><div class="cert-icon">J</div><div><h3>Core Java</h3><div class="cert-org">Naresh i Technologies · Hyderabad</div></div></div><p>Completed a course in Core Java.</p><div class="cert-meta"><span>May – July 2022</span><span>Course completion</span></div><div class="cert-status">✓ Course completed</div>
-<a class="cert-view" href="certificates/naresh.jpg" target="_blank" rel="noopener">View Certificate ↗</a></article>
+<div class="cert-preview"><span class="cert-type">Java Programming</span><a href="certificates/naresh.jpg" target="_blank" rel="noopener"><img src="certificates/naresh.jpg" alt="Naresh i Technologies Core Java certificate" loading="lazy"></a></div>
+<div class="cert-body"><h3>Core Java</h3><div class="cert-org">Naresh i Technologies · Hyderabad</div><p>Course completion in Core Java, strengthening object-oriented programming basics.</p><div class="cert-meta"><span>May – Jul 2022</span><span>Course completion</span><span>Completed</span></div><div class="cert-actions"><a class="cert-view" href="certificates/naresh.jpg" target="_blank" rel="noopener">View certificate ↗</a><span class="cert-skill">Java · OOP</span></div></div>
+</article>
 <article class="cert-card">
-<a href="certificates/codemantra.jpg" target="_blank" rel="noopener" aria-label="Open C / C++ Training certificate"><img class="cert-image" src="certificates/codemantra.jpg" alt="C / C++ Training certificate"></a><div class="cert-head"><div class="cert-icon">C++</div><div><h3>C / C++ Training</h3><div class="cert-org">CodeMantra · Indore</div></div></div><p>Completed practical C/C++ programming training at the CodeMantra learning centre.</p><div class="cert-meta"><span>7 Jan – 16 Mar 2019</span><span>Training certificate</span></div><div class="cert-status">✓ Training completed</div>
-<a class="cert-view" href="certificates/codemantra.jpg" target="_blank" rel="noopener">View Certificate ↗</a></article>
-<article class="cert-card"><div class="cert-head"><div class="cert-icon">☕</div><div><h3>Java Programming Intern</h3><div class="cert-org">CodSoft · Virtual Internship</div></div></div><p>Selected for a one-month educational internship focused on Java programming and practical tasks.</p><div class="cert-meta"><span>15 Dec 2026 – 15 Jan 2027</span><span>Offer ID: BY26RY247510</span></div><div class="cert-status" style="color:#f2c879">● In progress · Offer received</div></article>
+<div class="cert-preview"><span class="cert-type">Programming</span><a href="certificates/codemantra.jpg" target="_blank" rel="noopener"><img src="certificates/codemantra.jpg" alt="CodeMantra C and C++ training certificate" loading="lazy"></a></div>
+<div class="cert-body"><h3>C / C++ Training</h3><div class="cert-org">CodeMantra · Indore</div><p>Practical programming training in C and C++ at the CodeMantra learning centre.</p><div class="cert-meta"><span>Jan – Mar 2019</span><span>Training certificate</span><span>Completed</span></div><div class="cert-actions"><a class="cert-view" href="certificates/codemantra.jpg" target="_blank" rel="noopener">View certificate ↗</a><span class="cert-skill">C · C++ · Logic building</span></div></div>
+</article>
 </div>
-<div class="cert-note">Training certificates are available for review. The CodSoft item is an internship offer and is marked in progress; it will be updated to completed only after the internship ends.</div>
+<div class="cert-note"><strong style="color:var(--gold)">Internship · CodSoft</strong><p style="margin:6px 0 0">Java Programming Virtual Internship · 15 Dec 2026 – 15 Jan 2027 · Offer ID: BY26RY247510. <span class="cert-status progress">In progress · Offer received</span></p><p style="margin:6px 0 0">This is shown separately as an internship offer, not as a completed certificate.</p></div>
 </section>
-\n<section id="education">
+
+<section id="education">
 <div class="eyebrow">Academic background</div><h2 class="section-title">Education</h2>
 <div class="card"><h3>Bachelor of Technology – Computer Science</h3><p>Sri Aurobindo Institute of Technology · 2021</p><p>Foundation in computer science and software engineering concepts.</p></div>
 </section>
