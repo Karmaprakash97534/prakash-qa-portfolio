@@ -22,7 +22,7 @@ section{padding:48px 0}.section-title{font-size:30px;margin:0 0 8px}.section-sub
 .project-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.tag{font-size:11px;color:#142033;background:var(--gold);padding:4px 9px;border-radius:99px;font-weight:800;white-space:nowrap}
 ul{padding-left:20px;color:var(--muted)}li{margin:6px 0}.contact{display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact a{overflow-wrap:anywhere}
 footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px;text-align:center}
-@media(max-width:760px){.hero{grid-template-columns:1fr;padding:58px 0}.grid,.grid.three,.contact{grid-template-columns:1fr}.links{display:none}section{padding:34px 0}}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:58px 0}.grid,.grid.three,.contact{grid-template-columns:1fr}.links{display:flex;gap:12px;overflow-x:auto;white-space:nowrap;max-width:62%;font-size:12px;padding-bottom:4px}section{padding:34px 0}.nav{align-items:flex-start}.brand{white-space:nowrap}}
 
 /* Certifications */
 .cert-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
@@ -42,7 +42,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
 </style>
 </head>
 <body>
-<nav><div class="wrap nav"><div class="brand">P<span>V</span> · QA PORTFOLIO</div><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#education">Education</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="wrap nav"><div class="brand">P<span>V</span> · QA PORTFOLIO</div><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#qa-lab">QA Lab</a><a href="#test-design">Test Design</a><a href="#certifications">Certifications</a><a href="#education">Education</a><a href="#contact">Contact</a></div></div></nav>
 <main class="wrap">
 <header class="hero">
 <div>
@@ -98,6 +98,40 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
 </div>
 </section>
 
+<section id="qa-lab">
+<div class="eyebrow">AI-assisted testing practice</div><h2 class="section-title">QA Live Test Lab</h2>
+<p class="section-sub">A learning project exploring how local AI can support QA test design through a REST API.</p>
+<div class="grid">
+<article class="card">
+<div class="project-top"><h3>AI Test Case Generator</h3><span class="tag">In development</span></div>
+<p>Spring Boot backend integrated with a locally running Ollama model to generate manual test scenarios from a written requirement.</p>
+<ul><li>REST endpoint: <code>POST /api/ai/test-cases</code></li><li>Accepts a requirement in the request body.</li><li>Uses a local Llama 3.2 model through Ollama.</li><li>Designed to produce positive and negative test coverage.</li></ul>
+<div class="chips"><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">REST API</span><span class="chip">Ollama</span><span class="chip">Llama 3.2</span></div>
+<p><strong>Note:</strong> This is a local learning application, not a publicly hosted live demo.</p>
+</article>
+<article class="card">
+<div class="project-top"><h3>What I am practicing</h3><span class="tag">QA workflow</span></div>
+<ul><li>Convert requirements into test scenarios.</li><li>Validate API request and response behavior.</li><li>Check positive, negative, and empty-input cases.</li><li>Review generated output for completeness and correctness.</li></ul>
+<p>Next planned improvements include failure analysis, test execution planning, and reporting.</p>
+</article>
+</div>
+</section>
+
+<section id="test-design">
+<div class="eyebrow">Testing artifacts</div><h2 class="section-title">Sample Test Design</h2>
+<p class="section-sub">Illustrative examples showing how I structure test cases. Actual execution status should be recorded separately.</p>
+<div class="card" style="overflow-x:auto">
+<table style="width:100%;border-collapse:collapse;min-width:650px;font-size:13px">
+<thead><tr style="color:var(--gold);text-align:left"><th style="padding:10px;border-bottom:1px solid var(--line)">Test ID</th><th style="padding:10px;border-bottom:1px solid var(--line)">Scenario</th><th style="padding:10px;border-bottom:1px solid var(--line)">Expected Result</th><th style="padding:10px;border-bottom:1px solid var(--line)">Priority</th></tr></thead>
+<tbody>
+<tr><td style="padding:10px;border-bottom:1px solid var(--line)">LOGIN-001</td><td style="padding:10px;border-bottom:1px solid var(--line)">Login with valid username and password</td><td style="padding:10px;border-bottom:1px solid var(--line)">User is authenticated and reaches the products page</td><td style="padding:10px;border-bottom:1px solid var(--line)">High</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid var(--line)">LOGIN-002</td><td style="padding:10px;border-bottom:1px solid var(--line)">Login with an incorrect password</td><td style="padding:10px;border-bottom:1px solid var(--line)">An appropriate validation message is displayed</td><td style="padding:10px;border-bottom:1px solid var(--line)">High</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid var(--line)">CART-001</td><td style="padding:10px;border-bottom:1px solid var(--line)">Add a product to the cart</td><td style="padding:10px;border-bottom:1px solid var(--line)">Cart count and selected product are updated</td><td style="padding:10px;border-bottom:1px solid var(--line)">Medium</td></tr>
+<tr><td style="padding:10px">CHECKOUT-001</td><td style="padding:10px">Submit checkout with required fields empty</td><td style="padding:10px">Required-field validation is shown and checkout is blocked</td><td style="padding:10px">High</td></tr>
+</tbody></table>
+</div>
+<div class="cert-note">Sample bug report format: Bug ID · Title · Environment · Preconditions · Steps to Reproduce · Actual Result · Expected Result · Severity · Priority · Evidence.</div>
+</section>
 
 <section id="certifications">
 <div class="eyebrow">Credentials & learning</div><h2 class="section-title">Certifications, Training & Internship</h2>
