@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Prakash Vishwakarma — Fresher QA Automation Engineer portfolio. Java, Selenium, Playwright, Manual Testing and API Testing.">
+<title>Prakash Vishwakarma | QA Automation Engineer</title>
+<style>
+:root{--bg:#07111f;--panel:#101e31;--panel2:#14263d;--text:#edf4ff;--muted:#a8b8ce;--gold:#e9bd72;--cyan:#77d5e8;--line:#263b55}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#183653 0%,transparent 38%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.65}
+a{color:var(--cyan);text-decoration:none}a:hover{color:var(--gold)}.wrap{width:min(1120px,92%);margin:auto}
+nav{position:sticky;top:0;z-index:5;background:#07111fe8;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:16px}.brand{font-weight:800;letter-spacing:.4px}.brand span{color:var(--gold)}.links{display:flex;gap:20px;flex-wrap:wrap;font-size:13px}
+.hero{padding:90px 0 72px;display:grid;grid-template-columns:1.4fr .8fr;gap:42px;align-items:center}.eyebrow{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(42px,7vw,72px);line-height:1.05;margin:14px 0}.hero h2{font-size:clamp(20px,3vw,28px);color:var(--cyan);font-weight:600;margin:0 0 16px}.lead{color:var(--muted);font-size:17px;max-width:680px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:12px 18px;border-radius:9px;border:1px solid var(--gold);font-weight:700;display:inline-block}.primary{background:linear-gradient(120deg,#f0cf8e,#c58c42);color:#101827;border:0}.secondary{color:var(--text);border-color:#47617e}
+.hero-card,.card{background:linear-gradient(145deg,#14263d,#0d192a);border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:0 18px 50px #0003}.hero-card{position:relative;overflow:hidden}.hero-card:after{content:"";position:absolute;width:180px;height:180px;border:1px solid #e9bd7244;border-radius:50%;right:-70px;top:-75px;box-shadow:0 0 0 22px #e9bd7210,0 0 0 44px #e9bd7208}
+.initials{width:74px;height:74px;border-radius:18px;background:linear-gradient(135deg,#e9bd72,#8c6331);color:#111d2b;display:grid;place-items:center;font-size:26px;font-weight:900;margin-bottom:18px}
+.stat{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:10px 0;color:var(--muted)}.stat strong{color:var(--text)}
+section{padding:48px 0}.section-title{font-size:30px;margin:0 0 8px}.section-sub{color:var(--muted);margin:0 0 26px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.grid.three{grid-template-columns:repeat(3,1fr)}
+.card h3{margin:0 0 8px;color:var(--gold);font-size:19px}.card p{color:var(--muted);margin:8px 0}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.chip{font-size:12px;padding:5px 10px;border-radius:99px;background:#1b3550;border:1px solid #34516d;color:#dcecff}
+.project-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.tag{font-size:11px;color:#142033;background:var(--gold);padding:4px 9px;border-radius:99px;font-weight:800;white-space:nowrap}
+ul{padding-left:20px;color:var(--muted)}li{margin:6px 0}.contact{display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact a{overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px;text-align:center}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:58px 0}.grid,.grid.three,.contact{grid-template-columns:1fr}.links{display:flex;gap:12px;overflow-x:auto;white-space:nowrap;max-width:62%;font-size:12px;padding-bottom:4px}section{padding:34px 0}.nav{align-items:flex-start}.brand{white-space:nowrap}}
+
+/* Certifications */
+.cert-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cert-card{position:relative;overflow:hidden;background:linear-gradient(145deg,#14263d,#0d192a);border:1px solid var(--line);border-radius:18px;padding:24px;transition:transform .2s ease,border-color .2s ease}
+.cert-card:hover{transform:translateY(-4px);border-color:#b58b53}
+.cert-head{display:flex;align-items:flex-start;gap:14px}
+.cert-icon{flex:0 0 46px;width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:#e9bd7218;border:1px solid #e9bd7255;color:var(--gold);font-size:21px;font-weight:800}
+.cert-card h3{margin:0 0 5px;color:var(--gold);font-size:18px}
+.cert-org{color:var(--cyan);font-size:13px;font-weight:650}
+.cert-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.cert-meta span{font-size:11px;padding:5px 9px;border-radius:99px;background:#1b3550;border:1px solid #34516d;color:#dcecff}
+.cert-card p{color:var(--muted);font-size:14px;margin:14px 0 0}
+.cert-image{display:block;width:100%;height:210px;object-fit:contain;background:#fff;border-radius:12px;margin:0 0 18px;padding:8px}.cert-view{display:inline-block;margin-top:14px;padding:8px 12px;border:1px solid #47617e;border-radius:8px;font-size:13px;font-weight:700}
+.cert-status{display:inline-flex;margin-top:14px;color:#9fe2bd;font-size:12px;font-weight:700}
+.cert-note{margin-top:18px;padding:15px 18px;border:1px solid var(--line);border-radius:12px;color:var(--muted);background:#0c1a2a;font-size:13px}
+@media(max-width:760px){.cert-grid{grid-template-columns:1fr}}
+
+/* Certificate gallery refresh */
+.cert-intro{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}
+.cert-count{border:1px solid #b58b5366;background:#e9bd7212;color:var(--gold);padding:9px 14px;border-radius:12px;font-size:13px;font-weight:800;white-space:nowrap}
+.cert-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.cert-card{padding:0;overflow:hidden;background:linear-gradient(145deg,#14263d,#0b1727);border:1px solid var(--line);border-radius:18px;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.cert-card:hover{transform:translateY(-5px);border-color:#b58b53;box-shadow:0 18px 42px #0005}
+.cert-preview{position:relative;padding:18px;background:linear-gradient(135deg,#203951,#0d1b2c);border-bottom:1px solid var(--line)}
+.cert-preview img{display:block;width:100%;height:205px;object-fit:contain;background:#f7f7f7;border-radius:10px;padding:7px}
+.cert-type{position:absolute;top:28px;left:28px;background:#07111fe8;color:var(--gold);border:1px solid #e9bd7277;padding:5px 10px;border-radius:30px;font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.cert-body{padding:21px}
+.cert-body h3{margin:0 0 5px;color:var(--text);font-size:19px}
+.cert-org{color:var(--cyan);font-size:13px;font-weight:700}
+.cert-body p{color:var(--muted);font-size:13px;margin:12px 0}
+.cert-meta{display:flex;flex-wrap:wrap;gap:7px;margin:13px 0}
+.cert-meta span{font-size:11px;padding:5px 9px;border-radius:7px;background:#1b3550;border:1px solid #34516d;color:#dcecff}
+.cert-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px}
+.cert-view{display:inline-flex;align-items:center;gap:7px;padding:9px 13px;background:linear-gradient(120deg,#f0cf8e,#c58c42);color:#101827;border-radius:8px;font-size:12px;font-weight:800}
+.cert-view:hover{color:#101827;filter:brightness(1.08)}
+.cert-skill{font-size:11px;color:var(--cyan)}
+.cert-status{display:inline-flex;margin:0;color:#9fe2bd;font-size:11px;font-weight:800;letter-spacing:.4px;text-transform:uppercase}
+.cert-status.progress{color:#f2c879}
+.cert-note{margin-top:22px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;color:var(--muted);background:#0c1a2a;font-size:13px}
+@media(max-width:760px){.cert-grid{grid-template-columns:1fr}.cert-intro{align-items:flex-start;flex-direction:column}.cert-preview img{height:190px}}
+
+</style>
+</head>
+<body>
+<nav><div class="wrap nav"><div class="brand">P<span>V</span> · QA PORTFOLIO</div><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#qa-lab">QA Lab</a><a href="#test-design">Test Design</a><a href="#certifications">Certifications</a><a href="#education">Education</a><a href="#contact">Contact</a></div></div></nav>
+<main class="wrap">
+<header class="hero">
+<div>
+<div class="eyebrow">Fresher · Open to QA opportunities</div>
+<h1>Prakash<br>Vishwakarma</h1>
+<h2>QA Automation Engineer</h2>
+<p class="lead">Aspiring QA professional with hands-on portfolio projects in manual and automation testing. Interested in building reliable software through clear test cases, thoughtful validation, and maintainable browser automation.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore Projects</a><a class="btn secondary" href="Prakash_Vishwakarma_QA_Portfolio.pdf" download>Download Portfolio PDF</a></div>
+</div>
+<aside class="hero-card">
+<div class="initials">PV</div>
+<div class="stat"><span>Career level</span><strong>Fresher</strong></div>
+<div class="stat"><span>Focus</span><strong>QA & Automation</strong></div>
+<div class="stat"><span>Primary stack</span><strong>Java · Selenium</strong></div>
+<div class="stat"><span>Education</span><strong>B.Tech · CSE · 2021</strong></div>
+<p style="color:var(--muted);font-size:13px;margin-top:16px">Motivated to learn, practice, and contribute as a Junior QA Engineer.</p>
+</aside>
+</header>
+
+<section id="about">
+<div class="eyebrow">Profile</div><h2 class="section-title">About Me</h2>
+<p class="section-sub">A clear, honest introduction focused on skills and project practice.</p>
+<div class="card"><p> I am a B.Tech Computer Science graduate (2021) and an aspiring QA Automation Engineer. I have practiced software testing concepts and developed portfolio projects to apply manual testing and automation skills. My learning includes Java, Selenium WebDriver, TestNG, Maven, Page Object Model, Playwright fundamentals, API testing, SQL, Jira, and Postman.</p><p>I am currently seeking an entry-level opportunity where I can strengthen my testing skills, collaborate with a team, and grow through real project work.</p></div>
+</section>
+
+<section id="skills">
+<div class="eyebrow">Toolkit</div><h2 class="section-title">Technical Skills</h2><p class="section-sub">Skills practiced through learning and portfolio work.</p>
+<div class="grid three">
+<div class="card"><h3>Manual Testing</h3><p>Test scenarios, test cases, functional testing, positive/negative testing, regression, smoke and sanity testing, defect reporting.</p></div>
+<div class="card"><h3>Automation Testing</h3><p>Selenium WebDriver, Java, TestNG, Maven, Page Object Model, browser automation, assertions and waits.</p></div>
+<div class="card"><h3>Tools & Other Skills</h3><p>Playwright fundamentals, API testing, Postman, SQL, Jira, Eclipse, Git and GitHub, Allure Reporting.</p></div>
+</div>
+<div class="chips"><span class="chip">Java</span><span class="chip">Selenium WebDriver</span><span class="chip">TestNG</span><span class="chip">Maven</span><span class="chip">POM</span><span class="chip">Playwright</span><span class="chip">API Testing</span><span class="chip">SQL</span><span class="chip">Jira</span><span class="chip">Postman</span><span class="chip">Allure</span><span class="chip">GitHub</span></div>
+</section>
+
+<section id="projects">
+<div class="eyebrow">Practical work</div><h2 class="section-title">Featured Projects</h2><p class="section-sub">Portfolio projects demonstrating testing practice. These are not commercial employment experience.</p>
+<div class="grid">
+<article class="card">
+<div class="project-top"><h3>ShopSphere – E-commerce Automation</h3><span class="tag">22 test cases</span></div>
+<p>UI automation project using Java and Selenium WebDriver with a maintainable Page Object Model structure.</p>
+<ul><li>Automated e-commerce user flows including login, product selection, cart, and checkout.</li><li>Practiced positive and negative test scenarios and expected-result validation.</li><li>Used TestNG for test execution, Maven for build management, and Allure for reporting.</li><li>Executed and reviewed 22 test cases as part of the portfolio project.</li></ul>
+<div class="chips"><span class="chip">Java</span><span class="chip">Selenium</span><span class="chip">TestNG</span><span class="chip">Maven</span><span class="chip">POM</span><span class="chip">Allure</span></div>
+<a href="https://github.com/Karmaprakash97534" target="_blank" rel="noopener">GitHub profile →</a>
+</article>
+<article class="card">
+<div class="project-top"><h3>Karma Store – Manual Testing</h3><span class="tag">Manual QA</span></div>
+<p>Manual testing practice project for an e-commerce store, focused on structured test design and defect identification.</p>
+<ul><li>Created test cases for login and registration workflows.</li><li>Covered functional, positive, and negative test conditions.</li><li>Practiced documenting steps, expected results, and observed results.</li><li>Organized findings as clear bug reports for review.</li></ul>
+<div class="chips"><span class="chip">Test Cases</span><span class="chip">Functional Testing</span><span class="chip">Negative Testing</span><span class="chip">Bug Reporting</span></div>
+<a href="https://github.com/Karmaprakash97534/karma-store" target="_blank" rel="noopener">View Karma Store repository →</a>
+</article>
+</div>
+</section>
+
+<section id="qa-lab">
+<div class="eyebrow">AI-assisted testing practice</div><h2 class="section-title">QA Live Test Lab</h2>
+<p class="section-sub">A learning project exploring how local AI can support QA test design through a REST API.</p>
+<div class="grid">
+<article class="card">
+<div class="project-top"><h3>AI Test Case Generator</h3><span class="tag">In development</span></div>
+<p>Spring Boot backend integrated with a locally running Ollama model to generate manual test scenarios from a written requirement.</p>
+<ul><li>REST endpoint: <code>POST /api/ai/test-cases</code></li><li>Accepts a requirement in the request body.</li><li>Uses a local Llama 3.2 model through Ollama.</li><li>Designed to produce positive and negative test coverage.</li></ul>
+<div class="chips"><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">REST API</span><span class="chip">Ollama</span><span class="chip">Llama 3.2</span></div>
+<p><strong>Note:</strong> This is a local learning application, not a publicly hosted live demo.</p>
+</article>
+<article class="card">
+<div class="project-top"><h3>What I am practicing</h3><span class="tag">QA workflow</span></div>
+<ul><li>Convert requirements into test scenarios.</li><li>Validate API request and response behavior.</li><li>Check positive, negative, and empty-input cases.</li><li>Review generated output for completeness and correctness.</li></ul>
+<p>Next planned improvements include failure analysis, test execution planning, and reporting.</p>
+</article>
+</div>
+</section>
+
+<section id="test-design">
+<div class="eyebrow">Testing artifacts</div><h2 class="section-title">Sample Test Design</h2>
+<p class="section-sub">Illustrative examples showing how I structure test cases. Actual execution status should be recorded separately.</p>
+<div class="card" style="overflow-x:auto">
+<table style="width:100%;border-collapse:collapse;min-width:650px;font-size:13px">
+<thead><tr style="color:var(--gold);text-align:left"><th style="padding:10px;border-bottom:1px solid var(--line)">Test ID</th><th style="padding:10px;border-bottom:1px solid var(--line)">Scenario</th><th style="padding:10px;border-bottom:1px solid var(--line)">Expected Result</th><th style="padding:10px;border-bottom:1px solid var(--line)">Priority</th></tr></thead>
+<tbody>
+<tr><td style="padding:10px;border-bottom:1px solid var(--line)">LOGIN-001</td><td style="padding:10px;border-bottom:1px solid var(--line)">Login with valid username and password</td><td style="padding:10px;border-bottom:1px solid var(--line)">User is authenticated and reaches the products page</td><td style="padding:10px;border-bottom:1px solid var(--line)">High</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid var(--line)">LOGIN-002</td><td style="padding:10px;border-bottom:1px solid var(--line)">Login with an incorrect password</td><td style="padding:10px;border-bottom:1px solid var(--line)">An appropriate validation message is displayed</td><td style="padding:10px;border-bottom:1px solid var(--line)">High</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid var(--line)">CART-001</td><td style="padding:10px;border-bottom:1px solid var(--line)">Add a product to the cart</td><td style="padding:10px;border-bottom:1px solid var(--line)">Cart count and selected product are updated</td><td style="padding:10px;border-bottom:1px solid var(--line)">Medium</td></tr>
+<tr><td style="padding:10px">CHECKOUT-001</td><td style="padding:10px">Submit checkout with required fields empty</td><td style="padding:10px">Required-field validation is shown and checkout is blocked</td><td style="padding:10px">High</td></tr>
+</tbody></table>
+</div>
+<div class="cert-note">Sample bug report format: Bug ID · Title · Environment · Preconditions · Steps to Reproduce · Actual Result · Expected Result · Severity · Priority · Evidence.</div>
+</section>
+
+<section id="certifications">
+<div class="eyebrow">Learning milestones</div>
+<div class="cert-intro"><div><h2 class="section-title">Certificates & Training</h2><p class="section-sub" style="margin-bottom:0">A visual record of technical training, programming foundations and QA learning.</p></div><div class="cert-count">04 CERTIFICATES · 01 INTERNSHIP</div></div>
+<div class="cert-grid">
+<article class="cert-card">
+<div class="cert-preview"><span class="cert-type">Quality Assurance</span><a href="prakash_certificate_github.jpg" target="_blank" rel="noopener"><img src="prakash_certificate_github.jpg" alt="QEdge Technologies Full Stack Testing certificate" loading="lazy"></a></div>
+<div class="cert-body"><h3>Full Stack Testing</h3><div class="cert-org">QEdge Technologies · Hyderabad</div><p>Training in Manual Testing, Selenium and Playwright, building a foundation for software quality assurance.</p><div class="cert-meta"><span>Jul – Nov 2026</span><span>Certificate ID: QET09266</span><span>Completed</span></div><div class="cert-actions"><a class="cert-view" href="prakash_certificate_github.jpg" target="_blank" rel="noopener">View certificate ↗</a><span class="cert-skill">Manual QA · Selenium · Playwright</span></div></div>
+</article>
+<article class="cert-card">
+<div class="cert-preview"><span class="cert-type">Java Programming</span><a href="certificates/samyak.jpg" target="_blank" rel="noopener"><img src="certificates/samyak.jpg" alt="Samyak IT Solutions Core and Advanced Java certificate" loading="lazy"></a></div>
+<div class="cert-body"><h3>Core & Advanced Java</h3><div class="cert-org">Samyak IT Solutions Pvt. Ltd.</div><p>Practical training in Core and Advanced Java with project work and programming fundamentals.</p><div class="cert-meta"><span>Dec 2020 – Mar 2021</span><span>Certificate of Excellence</span><span>Completed</span></div><div class="cert-actions"><a class="cert-view" href="certificates/samyak.jpg" target="_blank" rel="noopener">View certificate ↗</a><span class="cert-skill">Java · OOP · Programming</span></div></div>
+</article>
+<article class="cert-card">
+<div class="cert-preview"><span class="cert-type">Java Programming</span><a href="certificates/naresh.jpg" target="_blank" rel="noopener"><img src="certificates/naresh.jpg" alt="Naresh i Technologies Core Java certificate" loading="lazy"></a></div>
+<div class="cert-body"><h3>Core Java</h3><div class="cert-org">Naresh i Technologies · Hyderabad</div><p>Course completion in Core Java, strengthening object-oriented programming basics.</p><div class="cert-meta"><span>May – Jul 2022</span><span>Course completion</span><span>Completed</span></div><div class="cert-actions"><a class="cert-view" href="certificates/naresh.jpg" target="_blank" rel="noopener">View certificate ↗</a><span class="cert-skill">Java · OOP</span></div></div>
+</article>
+<article class="cert-card">
+<div class="cert-preview"><span class="cert-type">Programming</span><a href="certificates/codemantra.jpg" target="_blank" rel="noopener"><img src="certificates/codemantra.jpg" alt="CodeMantra C and C++ training certificate" loading="lazy"></a></div>
+<div class="cert-body"><h3>C / C++ Training</h3><div class="cert-org">CodeMantra · Indore</div><p>Practical programming training in C and C++ at the CodeMantra learning centre.</p><div class="cert-meta"><span>Jan – Mar 2019</span><span>Training certificate</span><span>Completed</span></div><div class="cert-actions"><a class="cert-view" href="certificates/codemantra.jpg" target="_blank" rel="noopener">View certificate ↗</a><span class="cert-skill">C · C++ · Logic building</span></div></div>
+</article>
+</div>
+<div class="cert-note"><strong style="color:var(--gold)">Internship · CodSoft</strong><p style="margin:6px 0 0">Java Programming Virtual Internship · 15 Dec 2026 – 15 Jan 2027 · Offer ID: BY26RY247510. <span class="cert-status progress">In progress · Offer received</span></p><p style="margin:6px 0 0">This is shown separately as an internship offer, not as a completed certificate.</p></div>
+</section>
+
+<section id="education">
+<div class="eyebrow">Academic background</div><h2 class="section-title">Education</h2>
+<div class="card"><h3>Bachelor of Technology – Computer Science</h3><p>Sri Aurobindo Institute of Technology · 2021</p><p>Foundation in computer science and software engineering concepts.</p></div>
+</section>
+
+<section id="contact">
+<div class="eyebrow">Let's connect</div><h2 class="section-title">Contact</h2><p class="section-sub">Open to fresher and junior-level QA opportunities.</p>
+<div class="contact">
+<div class="card"><h3>Email</h3><a href="mailto:karmaprakash98@gmail.com">karmaprakash98@gmail.com</a></div>
+<div class="card"><h3>Phone</h3><a href="tel:+916232087158">+91 62320 87158</a></div>
+<div class="card"><h3>GitHub</h3><a href="https://github.com/Karmaprakash97534" target="_blank" rel="noopener">github.com/Karmaprakash97534</a></div>
+<div class="card"><h3>LinkedIn</h3><a href="https://www.linkedin.com/in/karma-prakash-a8b50b2a4" target="_blank" rel="noopener">linkedin.com/in/karma-prakash-a8b50b2a4</a></div>
+</div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Prakash Vishwakarma · QA Automation Engineer Portfolio · Fresher</div></footer>
+</body></html>
