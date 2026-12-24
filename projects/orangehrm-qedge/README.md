@@ -30,7 +30,13 @@
 - [Execution guide](EXECUTION-GUIDE.md)
 
 ## Continuous integration
-A GitHub Actions workflow validates the Selenium Maven project build and Playwright test discovery on relevant changes. A previously verified validation run ([run #9](https://github.com/Karmaprakash97534/prakash-qa-portfolio/actions/runs/51657670138)) completed successfully: Selenium Maven compile/package passed, and Playwright dependency installation, Chromium installation and test discovery passed. This is a historical setup check, not confirmation that the newest documentation commits have run in CI. The workflow deliberately does not execute tests against the live training site because authenticated access and verified Build 1 locators are not yet available. See [QA project validation workflow](../../.github/workflows/qa-project-validation.yml) and the [test execution log](TEST-EXECUTION-LOG.md).
+The latest verified [OrangeHRM QA Project Validation run #28](https://github.com/Karmaprakash97534/prakash-qa-portfolio/actions/runs/51663309853) completed successfully on commit `064864d`. Both jobs passed:
+- **Selenium Maven build:** Java setup and `mvn -B -DskipTests package` completed successfully. This compiles/packages the project; it does not execute Selenium tests.
+- **Playwright install and test discovery:** Node setup, dependency installation, Chromium installation and `npx playwright test --list` completed successfully. This discovers tests; it does not execute them in a browser against Build 1.
+
+The workflow also completed its artifact-upload steps. GitHub listed a Playwright evidence artifact for this run; no Selenium Surefire report artifact was listed. The Selenium job skips tests, so no Surefire test results are expected from this CI job. Artifact upload or workflow success must not be described as live test passes.
+
+The workflow deliberately does not execute tests against the live training site because authenticated access and verified Build 1 locators are not yet available. See [QA project validation workflow](../../.github/workflows/qa-project-validation.yml), [test execution log](TEST-EXECUTION-LOG.md) and [workflow artifacts](https://github.com/Karmaprakash97534/prakash-qa-portfolio/actions/runs/51663309853).
 
 ## Scope
 - Authentication and session management
