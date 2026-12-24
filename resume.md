@@ -1,51 +1,53 @@
 # Prakash Vishwakarma
-**QA Engineer | Manual Testing | Automation Testing | Java**
+**QA Automation Trainee | Junior QA Engineer | Software Testing Intern**
 
-6232087158 ·Karmaprakash98@gmail.com· India  
-https://www.linkedin.com/in/karma-prakash-a8b50b2a4?utm_source=share_via&utm_content=profile&utm_medium=member_android
-· GitHub: https://github.com/Karmaprakash97534
+Hyderabad, Telangana, India · +91 62320 87158 · karmaprakash98@gmail.com  
+[LinkedIn](https://www.linkedin.com/in/prakash-vishwakarma-b01a891a0) · [GitHub](https://github.com/Karmaprakash97534) · [QA Portfolio](https://karmaprakash97534.github.io/prakash-qa-portfolio/)
 
-## PROFESSIONAL SUMMARY
-Entry-level QA Engineer with hands-on project experience in manual testing and test automation, including a deployed full-stack web application. Familiar with SDLC, STLC, test case design, defect life cycle, functional, smoke, sanity, regression and retesting. Practical exposure to Selenium, Playwright, Java, JavaScript, API testing with Postman and REST Assured, SQL, TestNG, Maven and Jira.
+## Professional Summary
+Computer Science graduate with hands-on, project-based experience in software testing and web application development. Practiced manual test design and browser/API automation using Java, Selenium WebDriver, TestNG, Maven, Playwright, REST Assured and Postman. Built and documented full-stack applications using React, Angular, Spring Boot, Node.js and databases. Familiar with SDLC, STLC, Agile fundamentals, defect life cycle and regression testing. Seeking a paid internship, trainee or entry-level opportunity in QA / Software Testing.
 
-## TECHNICAL SKILLS
-- **Testing:** Manual, Functional, Smoke, Sanity, Regression, Retesting, Positive/Negative Testing, Boundary Value Analysis
-- **Automation:** Selenium WebDriver (basics), Playwright (basics), TestNG, REST Assured (project practice)
-- **Programming:** Java (basic), JavaScript
-- **API & Database:** Postman, REST API fundamentals, HTTP status codes, SQL (basic)
-- **Tools:** Jira (basic), Maven, Eclipse IDE, Git, GitHub
-- **Concepts:** SDLC, STLC, Test Scenarios, Test Cases, Bug Life Cycle, Severity and Priority
+## Technical Skills
+- **Testing:** Manual, Functional, Smoke, Sanity, Regression, Retesting, Positive/Negative, Boundary Testing
+- **Automation:** Java, Selenium WebDriver, TestNG, Maven, Page Object Model, Playwright
+- **API & Data:** REST Assured, Postman, REST API validation, SQL fundamentals, PostgreSQL, MongoDB
+- **Development:** Spring Boot, Spring Security, React, Angular, Node.js, Express, JavaScript
+- **Tools & Process:** Git, GitHub, Jira fundamentals, Allure Reporting, Docker, SDLC, STLC, Agile basics
 
-## PROJECTS
+## Projects
 
-### FabriTrack – Live Full-Stack Web Application
-**Tech:** React, Vite, Java 17, Spring Boot, Spring Security, Spring Data JPA, PostgreSQL, Maven, Docker, Render
-- Built and deployed a fabrication enquiry and project-management platform.
-- Implemented customer registration/sign-in, enquiry submission, and a customer portal for projects and quotations.
-- Developed secured admin workflows for managing enquiries, projects and quotations, with analytics and quotation PDF generation.
-- Implemented server-side validation and customer ownership checks for relevant portal operations.
-- **Live website:** https://fabritrack-c0kv.onrender.com/
-- **GitHub:** https://github.com/Karmaprakash97534/FabriTrack
+### ShopSphere — QA Automation Framework
+**Java · Selenium WebDriver · TestNG · Maven · Cucumber · REST Assured · Allure**
+- Built a portfolio automation framework with reusable Page Object classes and TestNG suite structure.
+- Added UI, API and optional JDBC test examples; included failure screenshots, logging and reporting integration.
+- [GitHub Repository](https://github.com/Karmaprakash97534/ShopSphere-Automation)
 
-### ShopSphere – QA Automation Framework
-**Tech:** Java, Selenium WebDriver, TestNG, Maven, REST Assured, Cucumber
-- Built a practice automation framework for e-commerce login, inventory, cart and checkout flows.
-- Created UI tests using Page Object Model-style page classes and TestNG.
-- Practised API CRUD validation and positive/negative login scenarios.
-- Added failure screenshots and reporting integration; executed the test suite successfully in practice runs.
-- **GitHub:** https://github.com/Karmaprakash97534/ShopSphere-Automation
+### FabriTrack — Live Full-Stack Enquiry & Project Platform
+**React · Vite · Java 17 · Spring Boot · Spring Security · PostgreSQL · Maven · Docker**
+- Developed a deployed web platform for fabrication enquiries, customer project tracking and quotations.
+- Implemented customer registration/sign-in, enquiry submission, protected admin workflows, quotation PDF generation and server-side validation.
+- [Live Website](https://fabritrack-c0kv.onrender.com/) · [GitHub Repository](https://github.com/Karmaprakash97534/FabriTrack)
+
+### KARVIO — Multi-Vendor E-commerce Portfolio Project
+**React · Angular · TypeScript · Node.js · Express · MongoDB**
+- Developed a React storefront with product catalogue, search/filter/sort, cart and Cash-on-Delivery order flow.
+- Built foundations for Angular admin/seller workflows, including seller review, product moderation and order-status management.
+- [Live Storefront](https://karma-store-rkr5.vercel.app/) · [GitHub Repository](https://github.com/Karmaprakash97534/karma-store)
 
 ### Playwright E-commerce Testing
-**Tech:** Playwright, JavaScript
-- Practised browser automation, element interactions and UI behaviour validation.
-- **GitHub:** https://github.com/Karmaprakash97534/playwright-ecommerce-project
+**Playwright · JavaScript**
+- Practiced browser automation, element interactions and UI behaviour validation.
+- [GitHub Repository](https://github.com/Karmaprakash97534/playwright-ecommerce-project)
 
-## EDUCATION
-**B.Tech – Computer Science and Engineering** | Sri Aurobindo Institute of Technology, Indore | 2021  
-Graduation: 71.3%
+## Internship & Training
+- **Java Programming Intern — CodSoft** | Dec 2026 – Present (ongoing)
+- **Full Stack Testing Training — QEdge** | Jul – Nov 2026 | Manual Testing, Selenium and Playwright
 
-## TRAINING & CERTIFICATION
-**Full Stack Testing Training – QEdge** | 4-month course | 2026
+## Education
+**B.Tech, Computer Science and Engineering**  
+Sri Aurobindo Institute of Technology, Indore | 2021 | 71.3%
 
-## CAREER OBJECTIVE
-Seeking an entry-level QA Engineer / Manual Tester / Automation Tester opportunity. Open to opportunities across India.
+## Career Target
+Open to paid internships, trainee programmes and entry-level QA / Software Testing roles in Hyderabad and across India, including remote opportunities.
+
+*Portfolio work is project-based and is not presented as commercial employment experience.*
