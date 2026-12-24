@@ -1,6 +1,6 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="OrangeHRM QEdge Regression">
-  <test name="Login smoke tests">
+  <listeners>\n    <listener class-name="com.prakash.orangehrm.FailureScreenshotListener"/>\n  </listeners>\n  <test name="Login smoke tests">
     <classes>
       <class name="com.prakash.orangehrm.LoginTest"/>
     </classes>
