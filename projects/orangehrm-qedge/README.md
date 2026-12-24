@@ -6,7 +6,7 @@
 **Project type:** Training / practice project documentation  
 **Testing coverage:** Manual testing, Selenium WebDriver and Playwright
 
-> **Execution integrity:** These documents define test coverage and starter automation. They do not claim that tests have been executed against the live application. A direct fetch of the supplied Build 1 URL currently returns a login-required response, so the authenticated application and its DOM have not yet been inspected. All execution statuses remain **NOT RUN** until the page is accessed and tests are run with authorized test credentials.
+> **Execution integrity:** These documents define test coverage and starter automation. They do not claim that tests have been executed against the live application. The Build 1 login page (OrangeHRM 4.10.1) has been reached and its visible login controls confirmed. Authentication was not completed, so the dashboard, protected modules and application DOM have not yet been inspected. All execution statuses remain **NOT RUN** until the page is accessed and tests are run with authorized test credentials.
 
 ## Portfolio showcase
 - [Project showcase and interview explanation](PROJECT-SHOWCASE.md)
