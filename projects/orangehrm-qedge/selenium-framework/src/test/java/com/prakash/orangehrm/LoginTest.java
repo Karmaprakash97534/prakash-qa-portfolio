@@ -1,44 +1,83 @@
 package com.prakash.orangehrm;
 
 import java.time.Duration;
+import java.util.List;
+
 import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
 public class LoginTest extends BaseTest {
-    private final By username = By.id("txtUsername");
-    private final By password = By.id("txtPassword");
-    private final By loginButton = By.id("btnLogin");
+
+    private WebElement firstVisible(List<By> candidates, String description) {
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        return wait.until(currentDriver -> {
+            for (By locator : candidates) {
+                for (WebElement element : currentDriver.findElements(locator)) {
+                    if (element.isDisplayed() && element.isEnabled()) {
+                        return element;
+                    }
+                }
+            }
+            return null;
+        });
+    }
+
+    private WebElement usernameField() {
+        return firstVisible(List.of(
+            By.cssSelector("input[autocomplete='username']"),
+            By.name("username"),
+            By.id("txtUsername"),
+            By.cssSelector("input[type='text']")
+        ), "username field");
+    }
+
+    private WebElement passwordField() {
+        return firstVisible(List.of(
+            By.cssSelector("input[autocomplete='current-password']"),
+            By.name("password"),
+            By.id("txtPassword"),
+            By.cssSelector("input[type='password']")
+        ), "password field");
+    }
+
+    private WebElement loginButton() {
+        return firstVisible(List.of(
+            By.xpath("//button[normalize-space()='Login' or normalize-space()='LOGIN']"),
+            By.cssSelector("input[type='submit'][value*='Login' i]"),
+            By.cssSelector("button[type='submit']"),
+            By.id("btnLogin")
+        ), "Login button");
+    }
+
+    private void assertStillOnLoginPage() {
+        new WebDriverWait(driver, Duration.ofSeconds(10))
+            .until(ExpectedConditions.urlContains("auth/login"));
+        Assert.assertTrue(driver.getCurrentUrl().toLowerCase().contains("auth/login"),
+            "An unauthenticated attempt must remain on the login page");
+    }
 
     @Test
     public void loginFormShouldBeVisible() {
-        Assert.assertTrue(driver.findElement(username).isDisplayed(), "Username field should be visible");
-        Assert.assertTrue(driver.findElement(password).isDisplayed(), "Password field should be visible");
-        Assert.assertTrue(driver.findElement(loginButton).isDisplayed(), "Login button should be visible");
+        Assert.assertTrue(usernameField().isDisplayed(), "Username field should be visible");
+        Assert.assertTrue(passwordField().isDisplayed(), "Password field should be visible");
+        Assert.assertTrue(loginButton().isDisplayed(), "Login button should be visible");
     }
 
     @Test
     public void emptyLoginShouldNotAuthenticate() {
-        driver.findElement(loginButton).click();
-        new WebDriverWait(driver, Duration.ofSeconds(5))
-            .until(ExpectedConditions.visibilityOfElementLocated(username));
-        Assert.assertTrue(driver.getCurrentUrl().contains("auth/login"),
-            "Empty credentials must not open a protected page");
+        loginButton().click();
+        assertStillOnLoginPage();
     }
 
     @Test
-    public void invalidCredentialsShouldNotAuthenticate() {
-        driver.findElement(username).sendKeys("invalid_training_user");
-        driver.findElement(password).sendKeys("invalid_training_password");
-        driver.findElement(loginButton).click();
-        new WebDriverWait(driver, Duration.ofSeconds(10))
-            .until(ExpectedConditions.or(
-                ExpectedConditions.urlContains("auth/login"),
-                ExpectedConditions.visibilityOfElementLocated(By.cssSelector(".login-form"))
-            ));
-        Assert.assertTrue(driver.getCurrentUrl().contains("auth/login"),
-            "Invalid credentials must not open a protected page");
+    public void invalidDummyCredentialsShouldNotAuthenticate() {
+        usernameField().sendKeys("invalid_training_user");
+        passwordField().sendKeys("invalid_training_password");
+        loginButton().click();
+        assertStillOnLoginPage();
     }
 }
