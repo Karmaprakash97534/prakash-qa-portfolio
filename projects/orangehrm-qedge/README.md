@@ -22,6 +22,7 @@
 - [Module coverage and execution tracker](MODULE-COVERAGE-EXECUTION-TRACKER.md)
 - [API test plan and endpoint discovery template](API-TEST-PLAN.md)
 - [Test execution log and release exit criteria](TEST-EXECUTION-LOG.md)
+- [Test execution summary template](TEST-EXECUTION-SUMMARY-TEMPLATE.md)
 - [Bug report template](BUG-REPORT-TEMPLATE.md)
 - [Defect severity and priority guide](DEFECT-SEVERITY-PRIORITY-GUIDE.md)
 - [Execution guide](EXECUTION-GUIDE.md)
