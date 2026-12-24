@@ -20,6 +20,7 @@ A QA practice project for the QEdge OrangeHRM Build 1 training application. It d
 | Deliverable | Location |
 |---|---|
 | Main project guide | [README](README.md) |
+| Delivery status and remaining live-test gates | [Delivery status](PROJECT-DELIVERY-STATUS.md) |
 | Manual test report | [Manual testing report](manual-testing-report.md) |
 | Selenium report | [Selenium report](selenium-automation-report.md) |
 | Playwright report | [Playwright report](playwright-testing-report.md) |
@@ -43,14 +44,14 @@ A QA practice project for the QEdge OrangeHRM Build 1 training application. It d
 The manual, Selenium and Playwright counts are design/planning items, not test passes. API scenarios are a discovery plan, not verified endpoint tests.
 
 ## CI evidence
-The GitHub Actions workflow **OrangeHRM QA Project Validation** completed successfully in [run #9](https://github.com/Karmaprakash97534/prakash-qa-portfolio/actions/runs/51657670138).
+The GitHub Actions workflow **OrangeHRM QA Project Validation** completed successfully in [run #39](https://github.com/Karmaprakash97534/prakash-qa-portfolio/actions/runs/51665952753).
 
 Verified by that workflow:
 - Selenium Maven compile/package step: successful.
 - Playwright dependencies and Chromium installation: successful.
 - Playwright test discovery: successful.
 
-The workflow does not execute the test suites against the live QEdge application. CI success confirms build/setup and discovery only.
+Run #39 compiled/packaged the Selenium project with tests skipped, and discovered 3 Playwright tests after installing dependencies and Chromium. The workflow does not execute the test suites against the live QEdge application. CI success confirms build/setup and discovery only.
 
 ## Known limitations and next execution gate
 An unauthenticated inspection of the supplied Build 1 URL returned a login-required response. The authenticated UI, available modules, role permissions and DOM locators have not been verified. The starter automation contains legacy OrangeHRM locator assumptions that must be checked against the actual Build 1 page before execution.
