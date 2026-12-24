@@ -32,6 +32,14 @@ jobs:
           cache: maven
       - name: Compile project without running live-site tests
         run: mvn -B -DskipTests package
+      - name: Upload Selenium test reports (when available)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: orangehrm-selenium-reports
+          path: projects/orangehrm-qedge/selenium-framework/target/surefire-reports/
+          if-no-files-found: ignore
+          retention-days: 14
 
   playwright-discovery:
     name: Playwright install and test discovery
@@ -52,3 +60,13 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Discover tests without executing against Build 1
         run: npx playwright test --list
+      - name: Upload Playwright reports and failure evidence (when available)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: orangehrm-playwright-evidence
+          path: |
+            projects/orangehrm-qedge/playwright-framework/playwright-report/
+            projects/orangehrm-qedge/playwright-framework/test-results/
+          if-no-files-found: ignore
+          retention-days: 14
