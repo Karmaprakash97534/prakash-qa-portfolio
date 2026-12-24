@@ -10,6 +10,7 @@
 
 ## Portfolio showcase
 - [Project showcase and interview explanation](PROJECT-SHOWCASE.md)
+- [QA interview walkthrough and sample answers](INTERVIEW-WALKTHROUGH.md)
 
 ## Reports
 - [Login page observation and login-focused test design](LOGIN-PAGE-OBSERVATION.md)
