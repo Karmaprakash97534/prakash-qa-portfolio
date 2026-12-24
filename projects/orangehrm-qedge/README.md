@@ -13,6 +13,7 @@
 
 ## Reports
 - [Login page observation and login-focused test design](LOGIN-PAGE-OBSERVATION.md)
+- [Synthetic test data and execution readiness checklist](TEST-DATA-AND-EXECUTION-CHECKLIST.md)
 - [Manual Testing Report](manual-testing-report.md)
 - [Selenium Automation Report](selenium-automation-report.md)
 - [Playwright Testing Report](playwright-testing-report.md)
