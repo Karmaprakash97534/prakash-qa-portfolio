@@ -22,7 +22,7 @@ public class BaseTest {
         driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(30));
         driver.get(System.getenv().getOrDefault(
             "ORANGEHRM_BASE_URL",
-            "http://orangehrm.qedgetech.com/symfony/web/index.php/auth/login"
+            "http://orangehrm.qedgetech.com/build1"
         ));
     }
 
