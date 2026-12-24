@@ -37,7 +37,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: orangehrm-selenium-reports
-          path: projects/orangehrm-qedge/selenium-framework/target/surefire-reports/
+          path: |
+            projects/orangehrm-qedge/selenium-framework/target/surefire-reports/
+            projects/orangehrm-qedge/selenium-framework/target/screenshots/
           if-no-files-found: ignore
           retention-days: 14
 
