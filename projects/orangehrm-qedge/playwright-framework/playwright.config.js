@@ -8,7 +8,7 @@ module.exports = defineConfig({
   reporter: [['list'], ['html', { open: 'never' }]],
   use: {
     baseURL: process.env.ORANGEHRM_BASE_URL ||
-      'http://orangehrm.qedgetech.com/symfony/web/index.php/auth/login',
+      'http://orangehrm.qedgetech.com/build1',
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
     video: 'retain-on-failure'
