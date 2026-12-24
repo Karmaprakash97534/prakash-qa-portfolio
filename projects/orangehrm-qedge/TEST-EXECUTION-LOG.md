@@ -22,14 +22,12 @@ The counts above are a planning baseline copied from the current project reports
 ## CI validation (2026-12-25)
 
 GitHub Actions workflow: **OrangeHRM QA Project Validation**
-- Workflow run: [Run #3](https://github.com/Karmaprakash97534/prakash-qa-portfolio/actions/runs/51655978880)
+- Workflow run: [Run #39](https://github.com/Karmaprakash97534/prakash-qa-portfolio/actions/runs/51665952753)
 - Overall result: Success
-- Selenium Maven build (compile/package): Success
-- Playwright dependency installation, Chromium installation and test discovery: Success
-- Playwright step explicitly discovers tests without executing them against Build 1.
-- Selenium step compiles/packages the project without running live-site tests.
-
-This CI result validates project setup and test discovery/build only. It does not change the live application test counts above; manual, Selenium live-site and Playwright live-site tests remain Not Run.
+- Selenium Maven build (compile/package): Success; the workflow explicitly skipped tests.
+- Playwright dependency installation and Chromium installation: Success.
+- Playwright test discovery: 3 tests discovered in 1 file using `playwright test --list`; browser tests were not executed.
+- This CI result validates build/setup and test discovery only. It does not change live application test counts; manual, Selenium live-site and Playwright live-site tests remain Not Run.
 
 ## Per-test execution record
 
