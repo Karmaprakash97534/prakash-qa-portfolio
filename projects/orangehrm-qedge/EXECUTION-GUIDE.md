@@ -1,67 +1,57 @@
-# OrangeHRM — Local Test Execution Guide
+# OrangeHRM Build 1 — Local Test Execution Guide
 
-These are starter automation projects. The legacy training application and selectors must be verified before trusting any result. No execution is claimed by adding these source files.
+These are starter automation projects. The Build 1 URL currently responds with a login-required result during unauthenticated inspection. Confirm the page in a browser and inspect its DOM before trusting any test result. No execution is claimed by adding source files.
 
 ## Environment
-
 - Java 17+
 - Maven 3.9+
 - Google Chrome
 - Node.js LTS and npm
-- Network access to the training application
-- Authorized test account only for positive login and protected-module tests
+- Access to the QEdge training application
+- Authorized training account for positive login and protected-module tests
 
 ## Selenium + TestNG
-
 From `projects/orangehrm-qedge/selenium-framework`:
 
-~~~bash
+```bash
 mvn clean test
-~~~
+```
 
-Optional environment overrides:
+PowerShell:
 
-~~~bash
-# PowerShell
-$env:ORANGEHRM_BASE_URL="http://orangehrm.qedgetech.com/symfony/web/index.php/auth/login"
+```powershell
+$env:ORANGEHRM_BASE_URL="http://orangehrm.qedgetech.com/build1"
 $env:HEADLESS="true"
 mvn clean test
-~~~
-
-Selenium Manager may resolve a compatible ChromeDriver automatically when supported.
+```
 
 ## Playwright
-
 From `projects/orangehrm-qedge/playwright-framework`:
 
-~~~bash
+```bash
 npm install
 npx playwright install chromium
 npm test
 npm run report
-~~~
+```
 
-PowerShell URL override:
+PowerShell:
 
-~~~powershell
-$env:ORANGEHRM_BASE_URL="http://orangehrm.qedgetech.com/symfony/web/index.php/auth/login"
+```powershell
+$env:ORANGEHRM_BASE_URL="http://orangehrm.qedgetech.com/build1"
 npm test
-~~~
+```
 
-## Expected outputs
+## Before execution
+1. Open Build 1 in a browser and confirm the login screen loads.
+2. Inspect the DOM and confirm whether `txtUsername`, `txtPassword`, and `btnLogin` exist. Update locators if they differ.
+3. Run negative tests with dummy credentials only.
+4. For positive login, use a dedicated authorized training account. Supply secrets through environment variables or a local ignored file; never commit credentials.
+5. Confirm module availability and role permissions before adding PIM, Leave, Time or Admin tests.
+6. Use synthetic training data only. Do not create, edit or delete real employee records.
 
-- Selenium: Maven Surefire / TestNG output under `target/surefire-reports`.
-- Playwright: HTML report under `playwright-report`; traces/screenshots under `test-results`.
-
-## Before running
-
-1. Confirm the URL is reachable and testing is permitted.
-2. Inspect the login page DOM; confirm IDs `txtUsername`, `txtPassword`, `btnLogin` still exist.
-3. If the site redirects or selectors differ, update the tests based on observed DOM.
-4. Negative tests use dummy credentials only. Never store a real password in source control.
-5. For positive login, pass credentials through environment variables and add a dedicated test that is disabled until an authorized account is supplied.
-6. Do not run employee create/edit/delete or leave approval against real people or production data.
-
-## Honest result reporting
-
-Record the date, URL/build, OS, browser version, command, tests run, pass/fail/skip totals and evidence. A source-code commit is not proof that tests passed.
+## Evidence and reporting
+- Selenium: `target/surefire-reports`
+- Playwright: `playwright-report`, `test-results`
+- Record date, Build 1 URL, OS, browser version, command, tests run, pass/fail/skip totals and evidence.
+- A code commit is not proof of test execution. Keep all cases as NOT RUN until executed.
