@@ -20,7 +20,7 @@
 - [Execution guide](EXECUTION-GUIDE.md)
 
 ## Continuous integration
-A GitHub Actions workflow validates the Selenium Maven project build and Playwright test discovery on relevant changes. It deliberately does not execute tests against the live training site because authenticated access and verified Build 1 locators are not yet available. See [QA project validation workflow](../../.github/workflows/qa-project-validation.yml).
+A GitHub Actions workflow validates the Selenium Maven project build and Playwright test discovery on relevant changes. The [latest validation run](https://github.com/Karmaprakash97534/prakash-qa-portfolio/actions/runs/51655978880) completed successfully: Selenium Maven compile/package passed, and Playwright dependency installation, Chromium installation and test discovery passed. The workflow deliberately does not execute tests against the live training site because authenticated access and verified Build 1 locators are not yet available. See [QA project validation workflow](../../.github/workflows/qa-project-validation.yml) and the [test execution log](TEST-EXECUTION-LOG.md).
 
 ## Scope
 - Authentication and session management
