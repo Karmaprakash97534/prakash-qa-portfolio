@@ -10,6 +10,7 @@
 
 ## Portfolio showcase
 - [Project showcase and interview explanation](PROJECT-SHOWCASE.md)
+- [Project delivery status and remaining live-test gates](PROJECT-DELIVERY-STATUS.md)
 - [QA interview walkthrough and sample answers](INTERVIEW-WALKTHROUGH.md)
 
 ## Reports
@@ -32,14 +33,14 @@
 
 ## Continuous integration
 
-The latest verified [OrangeHRM QA Project Validation run #38](https://github.com/Karmaprakash97534/prakash-qa-portfolio/actions/runs/51664993896) completed successfully on commit `40c2b243`. Both jobs passed:
+The latest verified [OrangeHRM QA Project Validation run #39](https://github.com/Karmaprakash97534/prakash-qa-portfolio/actions/runs/51665952753) completed successfully on commit `ab2df7a8`. Both jobs passed:
 
 - **Selenium Maven build:** Java setup and `mvn -B -DskipTests package` completed successfully. This validates compilation/package creation; it does not execute Selenium tests.
 - **Playwright install and test discovery:** Node setup, dependency installation, Chromium installation and `npx playwright test --list` completed successfully. Playwright discovered **3 login tests in 1 file**: login controls visible, empty credentials, and invalid dummy credentials. Discovery does not execute these tests in a browser.
 
-The Playwright discovery step previously failed because of an incorrectly escaped regular expression in `login.spec.js`. The expression was corrected in commit `40c2b243`, and run #38 confirms test discovery now succeeds. The workflow uploaded its evidence artifact; artifact creation is not a live test pass.
+Run #39 reconfirms that the workflow is green after the README update. The workflow's test discovery is not a live test pass. See the [project delivery status](PROJECT-DELIVERY-STATUS.md) for the exact completion boundary.
 
-The workflow deliberately does not execute tests against the live training site because authenticated access and verified Build 1 locators are not yet available. See [QA project validation workflow](../../.github/workflows/qa-project-validation.yml), [test execution log](TEST-EXECUTION-LOG.md) and [workflow artifacts](https://github.com/Karmaprakash97534/prakash-qa-portfolio/actions/runs/51664993896).
+The workflow deliberately does not execute tests against the live training site because authenticated access and verified Build 1 locators are not yet available. See [QA project validation workflow](../../.github/workflows/qa-project-validation.yml), [test execution log](TEST-EXECUTION-LOG.md) and [workflow run #39](https://github.com/Karmaprakash97534/prakash-qa-portfolio/actions/runs/51665952753).
 
 ## Scope
 - Authentication and session management
