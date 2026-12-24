@@ -1,82 +1,72 @@
-# OrangeHRM Manual Testing Report
+# OrangeHRM Build 1 — Manual Testing Report
 
-## 1. Report information
-
+## Report information
 | Field | Value |
 |---|---|
-| Project | OrangeHRM — QEdge training practice |
-| Application URL | http://orangehrm.qedgetech.com/symfony/web/index.php/auth/login |
-| Test type | Manual functional, negative, validation, navigation and regression |
-| Report status | Test design prepared; execution not yet performed |
+| Project | QEdge OrangeHRM Build 1 training practice |
+| Application URL | http://orangehrm.qedgetech.com/build1 |
+| Test types | Functional, negative, validation, navigation, authorization and regression |
 | Designed cases | 25 |
 | Executed / Passed / Failed / Blocked | 0 / 0 / 0 / 0 |
 | Overall result | NOT RUN |
 
-**Important:** Do not interpret a designed test case as an executed test. Fill Actual Result, Status and Evidence only after observing the application.
+**Important:** The URL returned a login-required response during unauthenticated inspection. The authenticated pages and actual module availability are not yet verified. Do not mark any case Pass or Fail without execution evidence.
 
-## 2. Objective
+## Objective
+Validate the Build 1 HRMS workflows that are actually available to the authorized training role. Confirm authentication, session behavior, navigation, employee workflows and access control without using real personal data.
 
-Validate important HRMS user journeys and input rules: authentication, dashboard navigation, employee information, leave/time workflows and role-based access where those modules are available in this legacy application.
+## Entry / exit criteria
+**Entry:** URL is reachable in browser; approved training account is available; user role and permitted modules are confirmed; synthetic test data is prepared.
 
-## 3. Entry and exit criteria
+**Exit:** every in-scope case has an execution status; failures include reproducible steps and evidence; blocked cases have reasons; regression impact is summarized.
 
-**Entry:** application is reachable; approved test account and role are available; test environment and data are confirmed.
+## Test cases
+All cases start as **NOT RUN**. Module-specific cases are conditional on the module being present in Build 1 and accessible to the test role.
 
-**Exit:** all in-scope cases have an execution status; failures have reproducible steps and evidence; blocked cases have reasons; regression impact is summarized.
-
-## 4. Test cases
-
-Status for every case: **NOT RUN**.
-
-| ID | Module | Scenario / Steps | Expected result | Priority |
+| ID | Module | Scenario | Expected result | Priority |
 |---|---|---|---|---|
-| ORH-MAN-001 | Login | Open login page | Login form loads without broken layout | High |
-| ORH-MAN-002 | Login | Submit with both fields empty | Required-field validation is shown; no login | High |
-| ORH-MAN-003 | Login | Enter valid username and wrong password | Login is rejected with a safe error message | High |
-| ORH-MAN-004 | Login | Enter unknown username and password | Login is rejected; no protected page access | High |
-| ORH-MAN-005 | Login | Enter username only and submit | Password validation is shown | High |
-| ORH-MAN-006 | Login | Enter password only and submit | Username validation is shown | High |
-| ORH-MAN-007 | Login | Type password in password field | Password characters are masked | Medium |
-| ORH-MAN-008 | Login | Submit valid authorized credentials | User reaches the correct landing page | Critical |
-| ORH-MAN-009 | Login | Use browser Back after logout | Protected page is not accessible without a valid session | High |
-| ORH-MAN-010 | Session | Log out using application control | Session ends and login page is displayed | High |
-| ORH-MAN-011 | Dashboard | Login and inspect dashboard widgets | Dashboard loads for the signed-in role | High |
-| ORH-MAN-012 | Navigation | Open each visible menu item | Correct module opens; no unexpected error | Medium |
-| ORH-MAN-013 | Authorization | Attempt a module not allowed for current role | Access is denied or menu is hidden according to role rules | Critical |
-| ORH-MAN-014 | PIM | Open PIM / employee list if available | Employee list page loads for an authorized role | High |
-| ORH-MAN-015 | PIM | Search using an existing employee identifier | Matching employee record is returned | High |
-| ORH-MAN-016 | PIM | Search using a non-existing employee value | No-result state is shown clearly | Medium |
-| ORH-MAN-017 | PIM | Submit employee form with required fields empty | Required-field validation appears; record is not created | High |
-| ORH-MAN-018 | PIM | Enter valid permitted employee details in training data | Record is saved and can be found | High |
-| ORH-MAN-019 | PIM | Edit an existing authorized training record | Updated values persist after save/reopen | High |
-| ORH-MAN-020 | Leave | Open Leave module if available | Leave page loads for permitted role | Medium |
-| ORH-MAN-021 | Leave | Submit leave form with missing required values | Validation appears and invalid request is not submitted | High |
-| ORH-MAN-022 | Leave | Enter an end date earlier than start date | Invalid date range is rejected | High |
-| ORH-MAN-023 | Time | Open Time module if available | Time page loads for permitted role | Medium |
-| ORH-MAN-024 | Admin | Open user-management page with authorized admin role | User list and permitted actions are displayed | High |
-| ORH-MAN-025 | Admin | Try admin-only URL with a non-admin account | Unauthorized access is prevented | Critical |
+| ORH-B1-MAN-001 | Login | Open Build 1 URL | Login page loads without broken layout | High |
+| ORH-B1-MAN-002 | Login | Submit empty form | Required validation; no authentication | High |
+| ORH-B1-MAN-003 | Login | Submit incorrect password | Authentication rejected safely | High |
+| ORH-B1-MAN-004 | Login | Submit unknown username | Authentication rejected | High |
+| ORH-B1-MAN-005 | Login | Enter username only | Password validation shown | Medium |
+| ORH-B1-MAN-006 | Login | Enter password only | Username validation shown | Medium |
+| ORH-B1-MAN-007 | Login | Type password | Characters masked | Medium |
+| ORH-B1-MAN-008 | Login | Sign in with authorized account | Correct landing page appears | Critical |
+| ORH-B1-MAN-009 | Session | Log out | Session ends and login page appears | High |
+| ORH-B1-MAN-010 | Session | Use browser Back after logout | Protected content remains inaccessible | High |
+| ORH-B1-MAN-011 | Dashboard | Inspect landing page | Role-appropriate dashboard loads | High |
+| ORH-B1-MAN-012 | Navigation | Open visible menu items | Correct pages open without unexpected errors | Medium |
+| ORH-B1-MAN-013 | Authorization | Open a role-restricted module | Access is denied or menu is hidden | Critical |
+| ORH-B1-MAN-014 | PIM | Open employee list, if available | List loads for permitted role | High |
+| ORH-B1-MAN-015 | PIM | Search existing synthetic employee | Matching record appears | High |
+| ORH-B1-MAN-016 | PIM | Search nonexistent employee | Clear no-result state appears | Medium |
+| ORH-B1-MAN-017 | PIM | Submit required fields empty | Validation appears; no record created | High |
+| ORH-B1-MAN-018 | PIM | Save valid synthetic employee, if authorized | Record saves and is searchable | High |
+| ORH-B1-MAN-019 | PIM | Edit synthetic employee, if authorized | Changes persist after reopen | High |
+| ORH-B1-MAN-020 | Leave | Open Leave module, if available | Page loads for permitted role | Medium |
+| ORH-B1-MAN-021 | Leave | Submit form with required fields empty | Validation appears; request not submitted | High |
+| ORH-B1-MAN-022 | Leave | Enter end date earlier than start date | Invalid date range rejected | High |
+| ORH-B1-MAN-023 | Time | Open Time module, if available | Page loads for permitted role | Medium |
+| ORH-B1-MAN-024 | Admin | Open user management as authorized admin | Only permitted actions are available | High |
+| ORH-B1-MAN-025 | Admin | Open admin-only route as non-admin | Unauthorized access prevented | Critical |
 
-## 5. Execution record
-
-| ID | Actual result | Status | Evidence / defect ID |
+## Execution record
+| Case range | Actual result | Status | Evidence |
 |---|---|---|---|
-| ORH-MAN-001 to 025 | Not executed | NOT RUN | Pending live access |
+| ORH-B1-MAN-001 to 025 | Not executed | NOT RUN | Awaiting authenticated Build 1 inspection |
 
-For execution, replace the grouped row with one row per case and record the actual observed behavior.
+## Defect template
+- Defect ID: ORH-B1-BUG-XXX
+- Title:
+- Build / URL / browser:
+- Preconditions:
+- Steps to reproduce:
+- Expected result:
+- Actual result:
+- Severity / priority:
+- Screenshot / video:
+- Status: New / Open / Fixed / Retest / Closed
 
-## 6. Defect report template
-
-- **Defect ID:** ORH-BUG-XXX
-- **Title:**
-- **Environment / browser:**
-- **Preconditions:**
-- **Steps to reproduce:**
-- **Expected result:**
-- **Actual result:**
-- **Severity / priority:**
-- **Screenshot / video:**
-- **Status:** New / Open / Fixed / Retest / Closed
-
-## 7. Summary
-
-Manual test design contains 25 cases across authentication, session, dashboard, navigation, PIM, leave, time and authorization. Execution is pending. No pass rate, defect count or product-quality conclusion can be reported until the cases are run.
+## Summary
+25 manual test cases have been designed. No execution has been performed yet, so there are no confirmed passes, failures, defects or pass-rate calculations.
