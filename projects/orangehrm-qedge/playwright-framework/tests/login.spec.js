@@ -50,7 +50,7 @@ test.describe('OrangeHRM Build 1 login page', () => {
     await page.goto('');
     const { login } = await loginForm(page);
     await login.click();
-    await expect(page).toHaveURL(/auth\\/login/i);
+    await expect(page).toHaveURL(/auth\/login/i);
   });
 
   test('invalid dummy credentials do not authenticate', async ({ page }) => {
@@ -59,6 +59,6 @@ test.describe('OrangeHRM Build 1 login page', () => {
     await username.fill('invalid_training_user');
     await password.fill('invalid_training_password');
     await login.click();
-    await expect(page).toHaveURL(/auth\\/login/i);
+    await expect(page).toHaveURL(/auth\/login/i);
   });
 });
