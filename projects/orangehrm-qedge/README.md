@@ -14,6 +14,7 @@
 - [Playwright Testing Report](playwright-testing-report.md)
 - [Build 1 module-wise test plan](BUILD1-TEST-PLAN.md)
 - [Requirements traceability matrix](TRACEABILITY-MATRIX.md)
+- [API test plan and endpoint discovery template](API-TEST-PLAN.md)
 - [Test execution log and release exit criteria](TEST-EXECUTION-LOG.md)
 - [Bug report template](BUG-REPORT-TEMPLATE.md)
 - [Execution guide](EXECUTION-GUIDE.md)
