@@ -8,6 +8,9 @@
 
 > **Execution integrity:** These documents define test coverage and starter automation. They do not claim that tests have been executed against the live application. A direct fetch of the supplied Build 1 URL currently returns a login-required response, so the authenticated application and its DOM have not yet been inspected. All execution statuses remain **NOT RUN** until the page is accessed and tests are run with authorized test credentials.
 
+## Portfolio showcase
+- [Project showcase and interview explanation](PROJECT-SHOWCASE.md)
+
 ## Reports
 - [Manual Testing Report](manual-testing-report.md)
 - [Selenium Automation Report](selenium-automation-report.md)
