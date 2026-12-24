@@ -11,7 +11,13 @@
 - [Selenium Automation Report](selenium-automation-report.md)
 - [Playwright Testing Report](playwright-testing-report.md)
 - [Build 1 module-wise test plan](BUILD1-TEST-PLAN.md)
+- [Requirements traceability matrix](TRACEABILITY-MATRIX.md)
+- [Test execution log and release exit criteria](TEST-EXECUTION-LOG.md)
+- [Bug report template](BUG-REPORT-TEMPLATE.md)
 - [Execution guide](EXECUTION-GUIDE.md)
+
+## Continuous integration
+A GitHub Actions workflow validates the Selenium Maven project build and Playwright test discovery on relevant changes. It deliberately does not execute tests against the live training site because authenticated access and verified Build 1 locators are not yet available. See [QA project validation workflow](../../.github/workflows/qa-project-validation.yml).
 
 ## Scope
 - Authentication and session management
