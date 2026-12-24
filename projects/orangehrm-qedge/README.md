@@ -49,3 +49,12 @@ Counts are designed coverage, not passed test counts. Update this table only aft
 - Do not commit passwords, session cookies, personal employee data or production records.
 - Record actual observed results and attach evidence before marking a case Pass or Fail.
 - If the old training site is unavailable, use an approved local/demo environment and clearly identify the environment in the report.
+
+
+## Runnable starter automation projects
+
+- [Execution guide](EXECUTION-GUIDE.md)
+- [Selenium Java + TestNG starter](selenium-framework/)
+- [Playwright JavaScript starter](playwright-framework/)
+
+The starter suites currently cover login-page visibility and negative login behavior using legacy OrangeHRM locator conventions. These locators and assertions must be confirmed against the live page. The source files have been committed, but **the suites have not yet been executed**.
