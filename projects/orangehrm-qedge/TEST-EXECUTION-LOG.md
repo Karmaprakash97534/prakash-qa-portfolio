@@ -1,0 +1,40 @@
+# OrangeHRM Build 1 — Test Execution Log
+
+## Environment
+- Application: http://orangehrm.qedgetech.com/build1
+- Environment access: Login required (authenticated UI not yet inspected)
+- Browser / version: Not recorded
+- Test data: Use synthetic, authorized training data only
+- Execution owner: [name]
+- Execution date: [YYYY-MM-DD]
+
+## Run summary
+
+| Suite | Planned | Passed | Failed | Blocked | Not Run |
+|---|---:|---:|---:|---:|---:|
+| Manual | 25 | 0 | 0 | 0 | 25 |
+| Selenium | 12 | 0 | 0 | 0 | 12 |
+| Playwright | 12 | 0 | 0 | 0 | 12 |
+| **Total planned entries** | **49** | **0** | **0** | **0** | **49** |
+
+The counts above are a planning baseline copied from the current project reports. They are not a claim that 49 independent tests have been implemented or executed. Update this table only from actual run results.
+
+## Per-test execution record
+
+| Test Case ID | Build | Date | Actual result | Status | Evidence | Defect ID |
+|---|---|---|---|---|---|---|
+| ORG-TC-001 | [build] | [date] | [observed behavior] | Not Run | [path/link] | [ID/N/A] |
+
+Duplicate the row for each executed test. Allowed statuses: Pass, Fail, Blocked, Not Run.
+
+## Release exit criteria
+- [ ] All in-scope tests have an execution status.
+- [ ] Critical and high-severity defects are fixed or formally accepted.
+- [ ] Failed tests have linked defect records and reproducible evidence.
+- [ ] Fixed defects have retest evidence.
+- [ ] Relevant regression tests have been rerun.
+- [ ] Test data contains no exposed secrets or real personal data.
+- [ ] Final summary states environment, build, scope, limitations and residual risks.
+
+## Current limitation
+The supplied Build 1 URL returned a login-required response during unauthenticated inspection. No authenticated module inspection, UI locator verification, Selenium run, Playwright run or manual execution has been completed here. Keep all tests Not Run until evidence is captured.
