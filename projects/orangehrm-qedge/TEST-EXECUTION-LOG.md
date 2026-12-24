@@ -5,8 +5,8 @@
 - Environment access: Login required (authenticated UI not yet inspected)
 - Browser / version: Not recorded
 - Test data: Use synthetic, authorized training data only
-- Execution owner: [name]
-- Execution date: [YYYY-MM-DD]
+- Execution owner: Prakash Vishwakarma 
+- Execution date: 24/10/2026
 
 ## Run summary
 
