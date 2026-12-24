@@ -22,6 +22,7 @@
 - [Requirements traceability matrix](TRACEABILITY-MATRIX.md)
 - [Module coverage and execution tracker](MODULE-COVERAGE-EXECUTION-TRACKER.md)
 - [API test plan and endpoint discovery template](API-TEST-PLAN.md)
+- [API discovery and execution worksheet](API-DISCOVERY-AND-EXECUTION-WORKSHEET.md)
 - [Test execution log and release exit criteria](TEST-EXECUTION-LOG.md)
 - [Test execution summary template](TEST-EXECUTION-SUMMARY-TEMPLATE.md)
 - [Build 1 locator discovery guide](LOCATOR-DISCOVERY-GUIDE.md)
