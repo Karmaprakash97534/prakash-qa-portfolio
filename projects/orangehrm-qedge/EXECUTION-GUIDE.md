@@ -55,3 +55,16 @@ npm test
 - Playwright: `playwright-report`, `test-results`
 - Record date, Build 1 URL, OS, browser version, command, tests run, pass/fail/skip totals and evidence.
 - A code commit is not proof of test execution. Keep all cases as NOT RUN until executed.
+
+## Login automation locator notes
+The Selenium and Playwright login suites now try semantic/common HTML attributes first, then legacy OrangeHRM IDs as fallbacks. These are **candidate locators**, not confirmed Build 1 selectors. The live DOM has not yet been inspected, so a test failure at locator discovery should be treated as a locator-discovery blocker—not automatically as an application defect.
+
+The current negative cases use only empty input and clearly invalid dummy values. No real account password is stored in source. Do not add a positive-login test until you have a dedicated authorized test account and a secure local way to supply its credentials.
+
+### Current login suite scope
+| Scenario | Selenium/TestNG | Playwright | Execution status |
+|---|---|---|---|
+| Login controls visible | Yes | Yes | Not Run |
+| Empty credentials rejected | Yes | Yes | Not Run |
+| Invalid dummy credentials rejected | Yes | Yes | Not Run |
+| Valid authorized login | Not added | Not added | Blocked: authorized test account and DOM verification |
