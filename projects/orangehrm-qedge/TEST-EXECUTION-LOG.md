@@ -48,5 +48,12 @@ Duplicate the row for each executed test. Allowed statuses: Pass, Fail, Blocked,
 - [ ] Test data contains no exposed secrets or real personal data.
 - [ ] Final summary states environment, build, scope, limitations and residual risks.
 
+## Browser access check (2026-12-25)
+
+- The Build 1 URL redirected to the OrangeHRM 4.10.1 login page.
+- The login page title and visible controls were observed: Username, Password, LOGIN and Forgot your password?.
+- Authentication was not completed by the browser automation session because the supplied chat credentials were not available to its credential store. No dashboard or protected modules were inspected.
+- No application data was changed and no test case was executed.
+
 ## Current limitation
-The supplied Build 1 URL returned a login-required response during unauthenticated inspection. No authenticated module inspection, UI locator verification, Selenium run, Playwright run or manual execution has been completed here. Keep all tests Not Run until evidence is captured.
+The login page is reachable, but authenticated module inspection, Build 1 DOM/locator verification, Selenium live-site execution, Playwright live-site execution and manual test execution remain incomplete. Keep all test cases Not Run until actual execution evidence is captured.
