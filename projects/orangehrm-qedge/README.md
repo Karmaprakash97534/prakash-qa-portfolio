@@ -1,5 +1,7 @@
 # OrangeHRM — QEdge Build 1 QA Practice Project
 
+[![QA Project Validation](https://github.com/Karmaprakash97534/prakash-qa-portfolio/actions/workflows/qa-project-validation.yml/badge.svg)](https://github.com/Karmaprakash97534/prakash-qa-portfolio/actions/workflows/qa-project-validation.yml)
+
 **Application under test:** [QEdge OrangeHRM Build 1](http://orangehrm.qedgetech.com/build1)  
 **Project type:** Training / practice project documentation  
 **Testing coverage:** Manual testing, Selenium WebDriver and Playwright
