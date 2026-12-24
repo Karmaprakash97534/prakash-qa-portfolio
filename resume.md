@@ -1,8 +1,9 @@
 # Prakash Vishwakarma
 **QA Engineer | Manual Testing | Automation Testing | Java**
 
-[Phone Number] · [Email Address] · India  
-[LinkedIn Profile URL] · GitHub: https://github.com/Karmaprakash97534
+6232087158 ·Karmaprakash98@gmail.com· India  
+https://www.linkedin.com/in/karma-prakash-a8b50b2a4?utm_source=share_via&utm_content=profile&utm_medium=member_android
+· GitHub: https://github.com/Karmaprakash97534
 
 ## PROFESSIONAL SUMMARY
 Entry-level QA Engineer with hands-on project experience in manual testing and test automation, including a deployed full-stack web application. Familiar with SDLC, STLC, test case design, defect life cycle, functional, smoke, sanity, regression and retesting. Practical exposure to Selenium, Playwright, Java, JavaScript, API testing with Postman and REST Assured, SQL, TestNG, Maven and Jira.
